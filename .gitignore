@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+.streamlit/secrets.toml
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Runtime database
+air_quality.db
+air_quality.db-wal
+air_quality.db-shm
+air_quality.db-journal
+
+# Local environment variables
+.env

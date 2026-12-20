@@ -1,0 +1,24 @@
+test_bad_chunks (test_review_regressions.ReviewTests.test_bad_chunks) ... ok
+test_bad_measurements_are_null (test_review_regressions.ReviewTests.test_bad_measurements_are_null) ... ok
+test_dashboard_modes (test_review_regressions.ReviewTests.test_dashboard_modes) ... ok
+test_each_packet_persisted_independently_of_refresh (test_review_regressions.ReviewTests.test_each_packet_persisted_independently_of_refresh) ... ok
+test_invalid_timestamp_not_stored (test_review_regressions.ReviewTests.test_invalid_timestamp_not_stored) ... ok
+test_large_numbers_and_nonstring_uuid (test_review_regressions.ReviewTests.test_large_numbers_and_nonstring_uuid) ... ok
+test_provisional_alert_and_comfort_priority (test_review_regressions.ReviewTests.test_provisional_alert_and_comfort_priority) ... ok
+test_ble_chunk_reassembly_and_malformed_rejection (test_v2_suite.TestBluetoothReceiver.test_ble_chunk_reassembly_and_malformed_rejection) ... ok
+test_error_state_clearing_and_stop (test_v2_suite.TestBluetoothReceiver.test_error_state_clearing_and_stop) ... ok
+test_uuid_validation_and_arduino_sync (test_v2_suite.TestBluetoothReceiver.test_uuid_validation_and_arduino_sync) ... ok
+test_invalid_iaq_rejected (test_v2_suite.TestClassification.test_invalid_iaq_rejected) ... ok
+test_strict_accuracy_validation (test_v2_suite.TestClassification.test_strict_accuracy_validation) ... ok
+test_valid_iaq_categories (test_v2_suite.TestClassification.test_valid_iaq_categories) ... ok
+test_chart_builder_handles_mixed_iso_and_empty (test_v2_suite.TestDashboardLogic.test_chart_builder_handles_mixed_iso_and_empty) ... ok
+test_mode_switching_and_csv_export (test_v2_suite.TestDashboardLogic.test_mode_switching_and_csv_export) ... ok
+test_stale_hardware_freshness_states (test_v2_suite.TestDashboardLogic.test_stale_hardware_freshness_states) ... ok
+test_insert_subsecond_duplicates_nulls_and_migration (test_v2_suite.TestDatabase.test_insert_subsecond_duplicates_nulls_and_migration) ... ok
+test_recommendations_and_alerts (test_v2_suite.TestRecommendations.test_recommendations_and_alerts) ... ok
+test_rapid_readings_have_unique_microsecond_timestamps_and_bounds (test_v2_suite.TestSimulator.test_rapid_readings_have_unique_microsecond_timestamps_and_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 2.984s
+
+OK
